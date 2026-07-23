@@ -88,8 +88,11 @@ Fully responsive across all devices.
 
 Clean and modular code structure.
 
-👨‍💻 Author
-Made with ❤️ by Moajjem Hossain
+
+
+👨‍💻 **Author**
+
+Made with ❤️ by **Moajjem Hossain**
 
 
 ---
