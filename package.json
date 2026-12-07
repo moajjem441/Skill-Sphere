@@ -26,6 +26,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/compression": "^1.8.1",
     "babel-plugin-react-compiler": "1.0.0",
     "daisyui": "^5.5.20",
     "eslint": "^9",
