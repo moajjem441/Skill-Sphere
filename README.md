@@ -36,7 +36,7 @@ The goal of this project is to build a full-stack style frontend learning platfo
 ## 🛠️ Tech Stack
 * **Framework:** Next.js (App Router)
 * **Library:** React.js
-* **Styling:** Tailwind CSS, HeroUI / DaisyUI
+* **Styling:** Tailwind CSS, HeroUI 
 * **Authentication:** Better Auth
 * **Icons:** React Icons
 
